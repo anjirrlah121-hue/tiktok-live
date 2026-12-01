@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "pp_tiktok",
+  "version": "${version}",
+  "name": "PP TikTok Live",
+  "description": "Gift, like, dan follow TikTok Live memicu efek di world Parkour Paradise.",
+  "environment": "*",
+  "entrypoints": { "main": ["pp.tiktok.PPTikTok"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
